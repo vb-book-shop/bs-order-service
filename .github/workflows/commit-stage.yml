@@ -3,8 +3,8 @@ on: push
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: vb-book-shop/order-service
-  LOCAL_IMAGE_NAME: order-service
+  IMAGE_NAME: vb-book-shop/bs-order-service
+  LOCAL_IMAGE_NAME: bs-order-service
   VERSION: latest
 
 jobs:
