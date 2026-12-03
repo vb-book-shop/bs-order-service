@@ -3,7 +3,7 @@ on: push
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: vlad-sidius/order-service
+  IMAGE_NAME: vb-book-shop/order-service
   LOCAL_IMAGE_NAME: order-service
   VERSION: latest
 
@@ -79,7 +79,7 @@ jobs:
         with:
           registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
-          password: ${{ secrets.GHCR_PAT }}
+          password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build container image
         run: |
