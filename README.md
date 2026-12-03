@@ -2,6 +2,8 @@
 
 BookStore Order Service – a Spring Boot WebFlux REST API for managing book orders.
 
+[![Commit Stage](https://github.com/vb-book-shop/bs-order-service/actions/workflows/commit-stage.yml/badge.svg)](https://github.com/vb-book-shop/bs-order-service/actions/workflows/commit-stage.yml)
+
 ## 🛠 Tech Stack
 
 - **Java 25**
